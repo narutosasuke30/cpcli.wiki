@@ -10,6 +10,7 @@ optional arguments:
 
 - All the sample test cases for problems are downloaded and saved inside `.metadata.json`. Running the `download` command again would force download all the sample test cases again.
 - Running all the other commands however, loads all the sample tests from the `.metadata.json` file. If the`.metadata.json` already do not exists for the problems corresponding to the given URI - problems are downloaded and saved then the earlier command is executed. This is made such that when testing a problem in hurry, we do not have to specifically run the download command. 
+- Verifying samples for interactive for interactive problems are not yet supported. If a problem has multiple answers and any one of them needs to be shown, the checker won't be able to test and would result in `WA` verdict. 
 
 ## Example
 
