@@ -19,6 +19,7 @@ optional arguments:
 cpcli -c cf::1339 download
 ```
 ```text
+Downloading page https://codeforces.com/contest/1339/problems
 Found: Codeforces Round #633 (Div. 2) ✅
 Scraping problems:
 Question 1: A-Filling-Diamonds [⏰ 1 sec] [1 Samples]
