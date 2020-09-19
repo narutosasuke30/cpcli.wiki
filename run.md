@@ -17,7 +17,8 @@ optional arguments:
                         Path of the program file (different from default file)
 ```
 
-By default, run will take the default `<Problem-Name>.cpp` file inside the respective contest directory. To specify another solution file, use the -s flag.
+- By default, run will take the default `<Problem-Name>.cpp` file inside the respective contest directory. To specify another solution file, use the -s flag.
+- Verifying samples for interactive for interactive problems are not yet supported. If a problem has multiple answers and any one of them needs to be shown, the checker won't be able to test and would result in `WA` verdict. 
 
 ## Example
 ```bash
