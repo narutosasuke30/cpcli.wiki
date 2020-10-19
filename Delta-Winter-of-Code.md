@@ -2,7 +2,7 @@
 <img src="https://imgur.com/TLx5rsv.png" width="325px" />
 
 ## Efficient Test Case Generators
-- API to generate test cases with efficient inbuilt support for methods to generate Tree, Graphs, etc with high customization. 
+- API to generate test cases with efficient inbuilt support for methods to generate Tree, Graphs, etc. 
 - The API can be exposed 2 ways:
 	1. Each `cpcli` project can have a directory (`gen` name maybe?)  where all the the generators file will be written. Each file will basically have a class subclassing `cpcli.gen.Generator` (path can vary) which will be detected as a generator by the project. The CLI tool can now be used to generate test cases by doing 
 	```
