@@ -1,6 +1,8 @@
 # Delta Winter of Code '20
 <img src="https://imgur.com/TLx5rsv.png" width="325px" />
 
+Do checkout the [Developer's Guide](../Developer%27s-Guide)
+
 ## Efficient Test Case Generators
 - API to generate test cases with efficient inbuilt support for methods to generate Tree, Graphs, etc. 
 - The API can be exposed 2 ways:
