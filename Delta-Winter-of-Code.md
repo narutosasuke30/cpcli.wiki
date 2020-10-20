@@ -13,3 +13,16 @@ Do checkout the [Developer's Guide](../Developer%27s-Guide)
 	Here `class-notifier` can either be the class name or a class property of the generator class.
 	
 	2. Completely CLI based (here we may not be able to give the user as much freedom as the class based which is okay). Should be a quick way to either generate a standard data structure with some customization. 
+
+## Platform Support
+
+Presently `cpcli` supports scraping problems from **CodeForces**, **CodeChef** and **CSES Problem Set**. This project will aim to add support for more popular competitive coding platforms such as:
+
+1. [**Google Kickstart**](https://codingcompetitions.withgoogle.com/kickstart) and [**Google CodeJam**](https://codingcompetitions.withgoogle.com/codejam)
+2. [**Facebook Hackercup**](https://www.facebook.com/codingcompetitions/hacker-cup/)
+3. [**Hackerrank**](https://www.hackerrank.com/dashboard)
+4. [**LeetCode**](https://leetcode.com/)
+5. [**AtCoder**](https://atcoder.jp/)
+6. [**SPOJ**](https://www.spoj.com/)
+
+**At least** support for **3 of the above platforms** is mandatory for the successful completion of this project. Refer to the code used to add support for [**CodeChef**](https://github.com/adityaa30/cpcli/blob/master/src/cpcli/platforms/codechef.py), [**CodeForces**](https://github.com/adityaa30/cpcli/blob/master/src/cpcli/platforms/codeforces.py) and [**CSES Problem Set**](https://github.com/adityaa30/cpcli/blob/master/src/cpcli/platforms/cses.py)
